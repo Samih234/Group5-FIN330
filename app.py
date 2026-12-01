@@ -26,4 +26,4 @@ st.write(f"50-Day Moving Average: ${ma50:.2f}")
 st.subheader("Closing Price Series")
 st.dataframe(closing_prices)
 
-             st.line_chart(closing_prices)
+st.line_chart(closing_prices)
